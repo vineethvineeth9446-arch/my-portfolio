@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vineeth Kumar R | Visual Designer, Photography &amp; Cinematography</title>
+  <meta name="description" content="Portfolio of Vineeth Kumar R — Visual Designer, Photographer, Cinematographer, and Video Editor from Palakkad, Kerala. Featuring the interactive Framora photobook flipbook and resume.">
+  <meta property="og:title" content="Vineeth Kumar R | Portfolio &amp; Framora Photobook">
+  <meta property="og:description" content="Explore Vineeth Kumar R's interactive Framora photography flipbook, film work, skills, and resume.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230c0b0a'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='36' fill='%23d29c80'>V</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#home" class="brand">Vineeth Kumar<b>.R</b></a>
+      <nav aria-label="Main" class="vnav">
+        <a href="#framora">Framora Book</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <div class="wrap hero-split" id="home">
+      <div>
+        <p class="eyebrow">Visual Designer · Photography &amp; Film · Palakkad, Kerala</p>
+        <h1>Vineeth <span class="rose">Kumar.R</span></h1>
+        <p class="intro-title">Sometimes a moment needs a photograph. <span>Sometimes it needs a film.</span></p>
+        <p class="intro-copy">I’m Vineeth, a visual designer, photographer, and filmmaker from Agali, Kerala. My work spans product and commercial video production, automotive and wildlife photography, church interiors, and short films—collected in my published photobook <em>Framora</em> and portfolio below.</p>
+        <div class="cta-row">
+          <a class="btn" href="#framora">Explore Framora</a>
+          <a class="btn-outline" href="#resume">View Resume</a>
+          <a class="btn-outline" href="./assets/Vineeth_Kumar_R_Resume.pdf" download="Vineeth_Kumar_R_Resume.pdf">Download Resume PDF</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-orbit-inner" aria-hidden="true"></div>
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <span class="hero-bokeh hero-bokeh-1" aria-hidden="true"></span>
+        <span class="hero-bokeh hero-bokeh-2" aria-hidden="true"></span>
+
+        <div class="gfx-badge gfx-aperture" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83m13.79-4-5.74 9.94"/>
+          </svg>
+        </div>
+
+        <div class="gfx-badge gfx-wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="hud-ruler" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <figure class="hero-portrait">
+          <span class="vf-corner vf-tl" aria-hidden="true"></span>
+          <span class="vf-corner vf-tr" aria-hidden="true"></span>
+          <span class="vf-corner vf-bl" aria-hidden="true"></span>
+          <span class="vf-corner vf-br" aria-hidden="true"></span>
+          <span class="vf-crosshair" aria-hidden="true"></span>
+          <img src="./assets/images/vineeth-portrait.webp" alt="Vineeth Kumar R holding his camera on a gimbal">
+        </figure>
+      </div>
+    </div>
+
+    <section id="framora" class="content framora-section">
+      <div class="framora-aura-wrap" aria-hidden="true">
+        <img id="bookAuraImg" class="book-aura-img" src="./assets/images/framora/page-01.jpg" alt="">
+        <div class="book-aura-vignette"></div>
+      </div>
+      <div class="wrap framora-wrap">
+        <div class="framora-header" data-reveal>
+          <div>
+            <p class="kicker">Published Photobook · 2025</p>
+            <h2>Framora <span class="gradient">Book.</span></h2>
+            <p class="leadin">Experience all 58 pages of my photography book with smooth 3D page-turn animations. Click any page edge, use arrow keys, swipe on touch screens, or jump directly to a chapter below.</p>
+          </div>
+        </div>
+
+        <div id="framoraChapters" class="framora-chapters" aria-label="Framora book chapters" data-reveal></div>
+
+        <div id="flipbookShell" class="flipbook-shell" tabindex="0" aria-label="Framora interactive animated photography book" data-reveal>
+          <div id="bookGhostTitle" class="book-ghost-title" aria-hidden="true">FRAMORA</div>
+          <div class="stage-aperture" aria-hidden="true">
+            <span class="aperture-ring-inner"></span>
+          </div>
+          <div class="stage-beams" aria-hidden="true"></div>
+          <div class="stage-motes" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="book-light-table" aria-hidden="true"></div>
+          <div class="flipbook-ambient" aria-hidden="true"></div>
+          <div class="flipbook-stage">
+            <span class="stage-corner stage-corner-tl" aria-hidden="true"></span>
+            <span class="stage-corner stage-corner-tr" aria-hidden="true"></span>
+            <span class="stage-corner stage-corner-bl" aria-hidden="true"></span>
+            <span class="stage-corner stage-corner-br" aria-hidden="true"></span>
+            <div class="stage-ornament stage-ornament-tl" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83m13.79-4-5.74 9.94"/>
+              </svg>
+            </div>
+            <div class="stage-ornament stage-ornament-tr" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <circle cx="12" cy="12" r="3.2"/>
+                <path d="M7 5v14M17 5v14"/>
+              </svg>
+            </div>
+            <div class="book-floor-shadow" aria-hidden="true"></div>
+
+            <button id="flipPrev" type="button" class="flip-arrow flip-arrow-prev" aria-label="Previous page">&#8592;</button>
+
+            <div id="bookViewport" class="book-viewport">
+              <div id="bookSpread" class="book-spread is-cover-mode">
+                <div id="stackLeft" class="book-stack-left" aria-hidden="true"></div>
+                <div id="stackRight" class="book-stack-right" aria-hidden="true"></div>
+
+                <div id="pageLeftPane" class="book-page book-page-left" title="Click or drag to turn back" hidden>
+                  <img id="pageLeftImg" alt="">
+                </div>
+
+                <div class="book-spine" aria-hidden="true"></div>
+
+                <div id="pageRightPane" class="book-page book-page-right" title="Click or drag to turn forward">
+                  <img id="pageRightImg" src="./assets/images/framora/page-01.jpg" alt="Framora cover">
+                </div>
+
+                <div id="flipCastShadow" class="flip-cast-shadow" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <button id="flipNext" type="button" class="flip-arrow flip-arrow-next" aria-label="Next page">&#8594;</button>
+          </div>
+
+          <div class="flipbook-controls">
+            <div class="flip-meta">
+              <span id="flipChapterBadge" class="flip-chapter-badge">Cover</span>
+              <span id="flipLabel">Page <strong>1</strong> of 58</span>
+              <span class="drag-cue">Drag Page</span>
+            </div>
+            <div class="flip-scrubber">
+              <input id="flipScrubber" type="range" min="0" max="29" value="0" aria-label="Jump to spread">
+            </div>
+            <div class="flip-actions">
+              <button id="flipGrid" type="button" class="ctrl-btn">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="1.5" width="5" height="5" rx="1"/><rect x="9.5" y="1.5" width="5" height="5" rx="1"/><rect x="1.5" y="9.5" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></svg>
+                <span>All Pages</span>
+              </button>
+              <button id="flipAuto" type="button" class="ctrl-btn">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M4.5 3.2v9.6L12.5 8 4.5 3.2z"/></svg>
+                <span class="btn-text">Auto Play</span>
+              </button>
+              <button id="flipLayout" type="button" class="ctrl-btn">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M8 2.5v11"/></svg>
+                <span class="btn-text">1-Page View</span>
+              </button>
+              <button id="flipZoom" type="button" class="ctrl-btn">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg>
+                <span>Zoom</span>
+              </button>
+              <button id="flipFullscreen" type="button" class="ctrl-btn">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/></svg>
+                <span class="btn-text">Fullscreen</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content skills-marquee-section" id="skills">
+      <div class="wrap">
+        <div class="skills-head" data-reveal>
+          <p class="kicker">Skills &amp; Tools</p>
+          <h2>Behind the lens <span class="gradient">&amp; editing desk.</span></h2>
+          <p class="leadin">Editing, color grading, photography, AI, and production tools I work with every day.</p>
+        </div>
+      </div>
+
+      <div class="marquee-stage" data-reveal>
+        <div class="marquee-row" aria-label="Video editing and design software">
+          <div class="marquee-track marquee-left">
+            <div class="marquee-group">
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-premiere.png"><span>Adobe Premiere Pro</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-aftereffects.png"><span>Adobe After Effects</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-davinci.png"><span>DaVinci Resolve</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-photoshop.png"><span>Adobe Photoshop</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-lightroom.png"><span>Adobe Lightroom Classic</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-illustrator.png"><span>Adobe Illustrator</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-indesign.png"><span>Adobe InDesign</span></div>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-premiere.png"><span>Adobe Premiere Pro</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-aftereffects.png"><span>Adobe After Effects</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-davinci.png"><span>DaVinci Resolve</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-photoshop.png"><span>Adobe Photoshop</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-lightroom.png"><span>Adobe Lightroom Classic</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-illustrator.png"><span>Adobe Illustrator</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-indesign.png"><span>Adobe InDesign</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee-row" aria-label="AI and office tools">
+          <div class="marquee-track marquee-right">
+            <div class="marquee-group">
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-flow.png"><span>Google Flow</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-claude.png"><span>Claude</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gemini.svg"><span>Gemini</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-grok.svg"><span>Grok</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-chatgpt.svg"><span>ChatGPT</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gdocs.svg"><span>Google Docs</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gslides.svg"><span>Google Slides</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-word.svg"><span>Microsoft Word</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-ppt.svg"><span>Microsoft PowerPoint</span></div>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-flow.png"><span>Google Flow</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-claude.png"><span>Claude</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gemini.svg"><span>Gemini</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-grok.svg"><span>Grok</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-chatgpt.svg"><span>ChatGPT</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gdocs.svg"><span>Google Docs</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-gslides.svg"><span>Google Slides</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-word.svg"><span>Microsoft Word</span></div>
+              <div class="tool-chip"><img alt="" src="./assets/images/icon-ppt.svg"><span>Microsoft PowerPoint</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="production-showcase" data-reveal>
+          <p class="panel-label">Photography &amp; Production</p>
+          <div class="prod-grid">
+            <button type="button" class="prod-card prod-card-camera" data-lightbox-src="./assets/images/prod-camera.jpg" data-lightbox-title="Camera Operation">
+              <div class="prod-media">
+                <img src="./assets/images/prod-camera.jpg" alt="Cinema camera rig on fluid-head tripod" loading="lazy">
+                <span class="prod-fx prod-fx-cam-flash" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-cam-flare" aria-hidden="true"></span>
+              </div>
+              <span class="prod-rec-badge" aria-hidden="true"><i></i>REC</span>
+              <span class="prod-num">01</span>
+              <div class="prod-copy">
+                <strong>Camera Operation</strong>
+                <span>Cinema &amp; mirrorless rigs</span>
+              </div>
+            </button>
+
+            <button type="button" class="prod-card prod-card-gimbal" data-lightbox-src="./assets/images/prod-gimbal.jpg" data-lightbox-title="Gimbal Operation">
+              <div class="prod-media">
+                <img src="./assets/images/prod-gimbal.jpg" alt="3-axis motorized camera gimbal stabilizer on dark backdrop" loading="lazy">
+                <span class="prod-fx prod-fx-gyro" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-gimbal-led" aria-hidden="true"></span>
+              </div>
+              <span class="prod-num">02</span>
+              <div class="prod-copy">
+                <strong>Gimbal Operation</strong>
+                <span>Fluid stabilized motion</span>
+              </div>
+            </button>
+
+            <button type="button" class="prod-card prod-card-greenscreen" data-lightbox-src="./assets/images/prod-greenscreen.jpg" data-lightbox-title="Green Screen">
+              <div class="prod-media">
+                <img src="./assets/images/prod-greenscreen.jpg" alt="Chroma-key green screen studio stage" loading="lazy">
+                <span class="prod-fx prod-fx-chroma" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-strobe-a" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-strobe-b" aria-hidden="true"></span>
+              </div>
+              <span class="prod-num">03</span>
+              <div class="prod-copy">
+                <strong>Green Screen</strong>
+                <span>Studio chroma-key lighting</span>
+              </div>
+            </button>
+
+            <button type="button" class="prod-card prod-card-drone" data-lightbox-src="./assets/images/prod-drone.jpg" data-lightbox-title="Drone Photography">
+              <div class="prod-media">
+                <img src="./assets/images/prod-drone.jpg" alt="DJI Mavic cinema drone isolated on dark backdrop" loading="lazy">
+                <span class="prod-fx prod-fx-rotor prod-rotor-1" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-rotor prod-rotor-2" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-rotor prod-rotor-3" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-rotor prod-rotor-4" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-drone-led prod-led-1" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-drone-led prod-led-2" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-drone-led prod-led-3" aria-hidden="true"></span>
+                <span class="prod-fx prod-fx-drone-flash" aria-hidden="true"></span>
+              </div>
+              <span class="prod-num">04</span>
+              <div class="prod-copy">
+                <strong>Drone Photography</strong>
+                <span>Aerial vistas &amp; tracking</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="content">
+      <div class="wrap">
+        <p class="kicker" data-reveal>Selected Work · 2025</p>
+        <h2 data-reveal>A photobook <span class="gradient">and two films.</span></h2>
+        <div class="worklist">
+          <article data-reveal>
+            <div>
+              <p class="kicker">Photography book · 2025</p>
+              <h3>Framora</h3>
+              <p>My first steps behind the lens, collected in a 58-page published book. The series moves from product, jewellery, and food styling to teenage fashion, a Porsche Boxster, church interiors, macro butterflies, birds, and the misty hills of Kerala.</p>
+            </div>
+            <div class="work-actions">
+              <a class="btn" href="#framora">Open Book</a>
+              <a class="btn-outline" href="https://www.creativehut.org/framora/" target="_blank" rel="noopener">Creative Hut</a>
+            </div>
+          </article>
+          <article data-reveal>
+            <div>
+              <p class="kicker">Architecture on film</p>
+              <h3>Flower Hill Cottage</h3>
+              <p>An interior videography portrait of Flower Hill Cottage capturing light, space, and atmosphere.</p>
+            </div>
+            <span class="work-year">June 2025</span>
+          </article>
+          <article data-reveal>
+            <div>
+              <p class="kicker">Moving image</p>
+              <h3>Untitled</h3>
+              <p>A short film from my 2025 cinematography portfolio.</p>
+            </div>
+            <span class="work-year">March 2025</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="content">
+      <div class="wrap">
+        <p class="kicker" data-reveal>Resume &amp; Background</p>
+        <h2 data-reveal>Experience, study <span class="gradient">&amp; resume.</span></h2>
+        <p class="leadin" data-reveal>Combining 2 years of commercial digital marketing video production with formal training in photography and cinematography at Creative Hut Institute of Photography and Film, Kerala.</p>
+
+        <div class="resume-layout" id="about">
+          <div class="resume-details">
+            <div class="exp-bento" data-reveal>
+              <div class="exp-copy">
+                <span class="exp-tag">Experience · Coimbatore</span>
+                <h3>Modern Dairy Machines</h3>
+                <p class="experience-role">Digital Marketing · Product Videography &amp; Editing</p>
+                <p>Shot product demonstrations for dairy and agricultural machinery. Edited footage into short videos for YouTube and Instagram, showing farmers how each machine works.</p>
+                <div class="pill-row">
+                  <span>Product Demos</span>
+                  <span>YouTube</span>
+                  <span>Instagram</span>
+                </div>
+              </div>
+              <div class="exp-stat" aria-hidden="true">
+                <strong>2<span>+</span></strong>
+                <small>Years</small>
+                <span>Commercial Film</span>
+              </div>
+            </div>
+
+            <div class="edu-panel" data-reveal>
+              <h3>Education &amp; Qualifications</h3>
+              <div class="edu-timeline">
+                <div class="edu-node">
+                  <b>Professional Diploma in Art of Photography &amp; Cinematography</b>
+                  <span>Creative Hut Institute of Photography and Film, Kerala</span>
+                </div>
+                <div class="edu-node">
+                  <b>Kerala Government Technical Examination (KGTE) in Photography</b>
+                  <span>Directorate of Technical Education, Kerala</span>
+                </div>
+                <div class="edu-node">
+                  <b>Assistant Cameraman (NSQF Level 3)</b>
+                  <span>Media and Entertainment Skill Council, under NCVET</span>
+                </div>
+                <div class="edu-node">
+                  <b>SSLC</b>
+                  <span>Govt. VHSS Agali</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-pair">
+              <div class="edu-panel" data-reveal>
+                <h3>Exhibitions</h3>
+                <div class="exhibit-row">
+                  <b>IIT Roorkee</b>
+                  <span class="exhibit-date">Jan 2025</span>
+                </div>
+                <div class="exhibit-row">
+                  <b>Creative Hut Gallery</b>
+                  <span class="exhibit-date">Mar 2025</span>
+                </div>
+              </div>
+
+              <div class="edu-panel" data-reveal>
+                <h3>Languages</h3>
+                <div class="pill-row">
+                  <span>English</span>
+                  <span>Malayalam</span>
+                  <span>Tamil</span>
+                </div>
+                <p class="panel-label" style="margin-top:20px;margin-bottom:6px;">Based In</p>
+                <p class="base-city">Agali · Palakkad, Kerala</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="resume-sheet-card" aria-label="Official Resume" data-reveal>
+            <div class="resume-card-top">
+              <p class="panel-label" style="margin:0;">Official Resume</p>
+              <span class="resume-format-badge">1 Page · CV</span>
+            </div>
+            <div class="resume-stage" id="resumeStage">
+              <button
+                type="button"
+                class="resume-preview-btn resume-folio-cover"
+                id="resumePreviewBtn"
+                data-lightbox-src="./assets/images/Vineeth_Kumar_R_Resume.jpg"
+                data-lightbox-title="Vineeth Kumar R — Resume"
+                aria-label="Click to open Vineeth Kumar R Resume">
+                <span class="resume-folio-grid" aria-hidden="true"></span>
+                <span class="resume-sheen" aria-hidden="true"></span>
+                <span class="resume-folio-body">
+                  <span class="resume-folio-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                      <polyline points="14 2 14 8 20 8"/>
+                      <line x1="8" y1="13" x2="16" y2="13"/>
+                      <line x1="8" y1="17" x2="13" y2="17"/>
+                    </svg>
+                  </span>
+                  <span class="resume-folio-kicker">Curriculum Vitae</span>
+                  <strong class="resume-folio-name">Vineeth Kumar R</strong>
+                  <span class="resume-folio-role">Photography · Cinematography · Video Editing</span>
+                  <span class="resume-folio-cta">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    Click to open resume
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="resume-card-actions">
+              <button
+                type="button"
+                class="btn resume-dl-main"
+                data-lightbox-src="./assets/images/Vineeth_Kumar_R_Resume.jpg"
+                data-lightbox-title="Vineeth Kumar R — Resume">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"/>
+                  <path d="M9 21H3v-6"/>
+                  <path d="M21 3l-7 7"/>
+                  <path d="M3 21l7-7"/>
+                </svg>
+                Open Resume
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="content contact">
+      <div class="wrap" data-reveal>
+        <p class="kicker">Project Enquiries</p>
+        <h2>What are <span class="gradient">we filming?</span></h2>
+        <p class="leadin">A place, a product, a story on film? Tell me what you have in mind, where you want to shoot and when.</p>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:vineethvineeth9446@gmail.com">Discuss a project</a>
+          <a class="btn-outline" href="tel:+917810098463">Call +91 78100 98463</a>
+          <a class="btn-outline" href="https://www.instagram.com/vineeth.photography_/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            @vineeth.photography_
+          </a>
+          <a class="btn-outline" href="https://www.creativehut.org/vineethkumarr/" target="_blank" rel="noopener">Creative Hut profile</a>
+        </div>
+        <p class="contact-info">
+          vineethvineeth9446@gmail.com · +91 78100 98463 · <a href="https://www.instagram.com/vineeth.photography_/" target="_blank" rel="noopener">Instagram: @vineeth.photography_</a><br>
+          Vishnunivas, Agali P.O., Palakkad, Kerala 678581
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>Vineeth Kumar R · Visual Designer</span>
+      <div class="foot-links">
+        <a href="https://www.instagram.com/vineeth.photography_/" target="_blank" rel="noopener">@vineeth.photography_</a>
+        <span>Palakkad, Kerala</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="mediaLightbox" class="lightbox">
+    <div class="lightbox-bar">
+      <span id="lightboxTitle">Preview</span>
+      <button id="lightboxClose" type="button" class="ctrl-btn">Close</button>
+    </div>
+    <img id="lightboxImg" alt="">
+  </dialog>
+
+  <dialog id="framoraGridModal" class="lightbox grid-dialog">
+    <div class="lightbox-bar">
+      <span>Framora · All 58 Pages</span>
+      <button id="framoraGridClose" type="button" class="ctrl-btn">Close</button>
+    </div>
+    <div id="framoraGridBody" class="framora-grid-body"></div>
+  </dialog>
+
+  <script src="./script.js"></script>
+</body>
+</html>
